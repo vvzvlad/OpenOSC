@@ -307,7 +307,7 @@ void ApplicationController::scopeKeys(uint32_t keys, uint32_t now, bool fine) {
         return;
     }
     holdKeys(keys, now);
-    if (keys & Keypad::Relative) view_.scopeFooterPage(); // REL has no other Scope use; its hold is power.
+    if (keys & Keypad::Relative) view_.scopeFooterPage(); // REL's tap (a 1 s hold with the short-press power off); REL has no other Scope use.
     if (keys & Keypad::F1) cycleScopeTrace(plot::Focus::Scale);
     if (keys & Keypad::F2) cycleScopeTrace(plot::Focus::Position);
     setScopeFocus(focus_);

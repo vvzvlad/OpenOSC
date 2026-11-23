@@ -208,6 +208,10 @@
             "full": "Удержание для выключения",
             "short": "Удержание выкл."
         },
+        "power_off_short_press": {
+            "full": "Короткое нажатие",
+            "short": "Коротко"
+        },
         "settings_generator_at_startup": {
             "full": "Генератор при включении",
             "short": "Генератор при старте"
@@ -603,6 +607,7 @@
         "msg_run_mode_applied_restart_acquisition": "Тактирование применено; перезапустите сбор",
         "msg_360_mhz_not_started_boot_guard_unavailable": "360 MHz не запущены: защита загрузки недоступна",
         "msg_hold_to_power_off": "Удерживайте для выключения",
+        "msg_powering_off": "Выключение...",
         "msg_usb_remote_off": "Управление по USB выключено",
         "msg_no_storage_settings_will_not_save": "Нет накопителя: настройки не сохранятся",
         "msg_storage_error_settings_may_not_save": "Ошибка накопителя: настройки могут не сохраниться",

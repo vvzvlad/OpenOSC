@@ -286,6 +286,10 @@
             "full": "Pulsación para apagar",
             "short": "Pulsación apagado"
         },
+        "power_off_short_press": {
+            "full": "Pulsación corta",
+            "short": "Corta"
+        },
         "settings_generator_at_startup": {
             "full": "Generador al arrancar",
             "short": "Generador inicio"
@@ -736,6 +740,7 @@
         "msg_run_mode_applied_restart_acquisition": "Modo de reloj aplicado; reinicie la adquisición",
         "msg_360_mhz_not_started_boot_guard_unavailable": "360 MHz no iniciado: protección de arranque no disponible",
         "msg_hold_to_power_off": "Mantenga pulsado para apagar",
+        "msg_powering_off": "Apagando...",
         "msg_usb_remote_off": "USB remoto desactivado",
         "msg_no_storage_settings_will_not_save": "Sin almacenamiento: los ajustes no se guardarán",
         "msg_storage_error_settings_may_not_save": "Error de almacenamiento: los ajustes podrían no guardarse",
