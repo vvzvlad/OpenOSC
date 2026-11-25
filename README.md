@@ -502,7 +502,7 @@ In a confirmation, **F3** confirms and **F2** cancels at once. It starts on **CA
 offer to start after an update): left/right select **CONFIRM**, **MENU** presses the selected one.
 **POWER-ON HOLD** shows how many milliseconds the factory bootloader makes you hold the power button
 after switching on, and sets any value from 1 to 65535 (**L/R** = digit, **UP/DOWN** = change it).
-It works only with a factory bootloader it recognises; with any other it writes nothing.
+It works only with a factory bootloader it knows by the CRC-32 of the whole bootloader; with any other it writes nothing.
 If the computer still has the USB drive mounted, Recovery first asks **DISCONNECT USB DISK?**.
 Confirm it and Recovery detaches the drive itself; the cable can stay connected. The drive
 reconnects when you return to the Recovery menu.
