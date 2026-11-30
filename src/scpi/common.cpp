@@ -68,7 +68,7 @@ bool Engine::common(const Command &c) {
     } else if (match("SYSTem:KEY")) {
         // SYSTem:KEY <name>[,<ms>]: a panel key held for ms (default 100) through the real input path; MODE,
         // like the key, may reconnect USB (the reply is lost) and REL held past the power-off hold setting
-        // powers the device off.
+        // powers the device off; with its Short press, REL pressed under 500 ms does (the default 100 ms too).
         static constexpr struct { const char *name; uint32_t key; } keys[] = {
             {"F1",Keypad::F1},{"F2",Keypad::F2},{"F3",Keypad::F3},{"F4",Keypad::F4},{"MENU",Keypad::Menu},
             {"UP",Keypad::Up},{"DOWN",Keypad::Down},{"LEFT",Keypad::Left},{"RIGHT",Keypad::Right},

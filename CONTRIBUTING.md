@@ -82,7 +82,9 @@ in `platformio.ini`.
 5. Follow the style of the surrounding code: C++17, no exceptions, no RTTI and no heap
    allocation outside LVGL.
 6. Do not modify the code in `vendor/`, except to update a third-party component as a whole.
-7. Do not add code that writes to the factory block (`0x08000000`–`0x0801FFFF`).
+7. Do not add code that writes to the factory block (`0x08000000`–`0x0801FFFF`), except Recovery's
+   POWER-ON HOLD, which rewrites the bootloader's sector `0x0800E000` only
+   (`src/recovery/power_hold.cpp`).
 
 ## License
 
