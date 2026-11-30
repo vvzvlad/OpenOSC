@@ -195,6 +195,10 @@
         "settings_auto_power_off": "Auto power off",
         "settings_wake_on_measurement": "Wake on measurement",
         "settings_power_off_hold": "Power-off hold",
+        "power_off_short_press": {
+            "full": "Short press",
+            "note": "Power-off hold option: a short REL press powers off"
+        },
         "settings_generator_at_startup": "Generator at startup",
         "settings_power_on_keys": "Power-on keys",
         "settings_key_auto_range": {
@@ -637,6 +641,7 @@
         "msg_run_mode_applied_restart_acquisition": "Run mode applied; restart acquisition",
         "msg_360_mhz_not_started_boot_guard_unavailable": "360 MHz not started: boot guard unavailable",
         "msg_hold_to_power_off": "Hold to power off",
+        "msg_powering_off": "Powering off...",
         "msg_usb_remote_off": "USB Remote off",
         "msg_no_storage_settings_will_not_save": "No storage: settings will not save",
         "msg_storage_error_settings_may_not_save": "Storage error: settings may not save",

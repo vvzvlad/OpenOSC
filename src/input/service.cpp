@@ -26,9 +26,9 @@ void InputService::suppress() {
     CriticalSection guard;
     input.reset(sampled(Board::milliseconds()),Board::milliseconds());
 }
-void InputService::wake() {
+void InputService::wake(bool relativeHold) {
     CriticalSection guard;
-    input.wake(sampled(Board::milliseconds()),Board::milliseconds());
+    input.wake(sampled(Board::milliseconds()),Board::milliseconds(),relativeHold);
 }
 bool InputService::powerHold(uint32_t &elapsed) { return input.powerHold(elapsed); }
 bool InputService::inject(uint32_t key, uint32_t ms) {
